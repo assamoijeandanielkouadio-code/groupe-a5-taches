@@ -14,15 +14,13 @@ Le projet est réalisé individuellement. Une seule personne prend en charge les
 
 | Partie | Branche | Fichier | Responsable |
 |---|---|---|---|
-| Structure HTML | `feature-html` | `index.html` | Même contributeur |
-| Mise en forme CSS | `feature-css` | `style.css` | Même contributeur |
-| Fonctionnalités JavaScript | `feature-js` | `script.js` | Même contributeur |
-| Documentation | `feature-readme` | `README.md` | Même contributeur |
+| Structure HTML | `feature-html` | `index.html` | Dany |
+| Mise en forme CSS | `feature-css` | `style.css` | Dany |
+| Fonctionnalités JavaScript | `feature-js` | `script.js` | Dany |
+| Documentation | `feature-readme` | `README.md` | Dany |
 
 ## Utilisation
 1. Ouvrir `index.html` dans un navigateur.
 2. Saisir une tâche puis cliquer sur « Ajouter ».
 3. Cliquer sur une tâche pour la marquer comme terminée ou la réactiver.
 
-## Remarque
-Le travail est individuel : les branches représentent les différentes parties du projet et non quatre personnes différentes. Le responsable utilise son identité Git réelle et ne simule pas de contributeurs.
